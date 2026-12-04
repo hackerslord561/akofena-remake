@@ -1,0 +1,15 @@
+node_modules/
+_archive/
+.idea/
+*.7z
+*.zip
+*.har
+local-db.json
+mirror/_assets_backup/
+mirror/assets/models/
+mirror/assets/audio/
+mirror/assets/stages/
+mirror/assets/portraits/
+mirror/assets/crowd/
+mirror/assets/props/
+mirror/assets/env/

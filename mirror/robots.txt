@@ -1,0 +1,8 @@
+# AKOFENA: Blades of the Ancestors (akofena.reluspatial.com)
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /venue.html
+
+Sitemap: https://akofena.reluspatial.com/sitemap.xml

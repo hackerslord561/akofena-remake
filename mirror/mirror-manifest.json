@@ -1,0 +1,4016 @@
+{
+  "origin": "https://akofena.reluspatial.com",
+  "savedCount": 923,
+  "savedFiles": [
+    {
+      "path": "index.html",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/economy-DNAkkOvw.js",
+      "bytes": 24836
+    },
+    {
+      "path": "assets/roster-Duu8gdzT.js",
+      "bytes": 7073
+    },
+    {
+      "path": "assets/venue-byEc6ci-.js",
+      "bytes": 278304
+    },
+    {
+      "path": "assets/tournament-BoFN0Ttj.js",
+      "bytes": 72438
+    },
+    {
+      "path": "assets/origin-C7e6sdMH.js",
+      "bytes": 140795
+    },
+    {
+      "path": "assets/pay-WRHvDEwN.js",
+      "bytes": 6428
+    },
+    {
+      "path": "assets/kit-F84M1-Ym.js",
+      "bytes": 366411
+    },
+    {
+      "path": "assets/three.core-DQb_wOuk.js",
+      "bytes": 281660
+    },
+    {
+      "path": "assets/SkeletonUtils-CHxfGqZJ.js",
+      "bytes": 449
+    },
+    {
+      "path": "assets/icons/icon-180.png",
+      "bytes": 66482
+    },
+    {
+      "path": "assets/icons/icon-192.png",
+      "bytes": 74915
+    },
+    {
+      "path": "assets/race-DQ_CLt33.js",
+      "bytes": 11792
+    },
+    {
+      "path": "assets/lore-Xe85_Yib.js",
+      "bytes": 25332
+    },
+    {
+      "path": "assets/menu/cards/tours.webp",
+      "bytes": 62940
+    },
+    {
+      "path": "assets/venue-CMjZ085x.css",
+      "bytes": 346406
+    },
+    {
+      "path": "assets/main-c0hQmMXS.css",
+      "bytes": 454966
+    },
+    {
+      "path": "assets/main-n9nXeCJ0.js",
+      "bytes": 1544506
+    },
+    {
+      "path": "assets/menu/cards/online.webp",
+      "bytes": 60538
+    },
+    {
+      "path": "assets/menu/cards/training.webp",
+      "bytes": 68918
+    },
+    {
+      "path": "assets/menu/cards/boards.webp",
+      "bytes": 70228
+    },
+    {
+      "path": "assets/menu/cards/clans.webp",
+      "bytes": 66494
+    },
+    {
+      "path": "assets/menu/cards/choice.webp",
+      "bytes": 63208
+    },
+    {
+      "path": "assets/og/akofena-share.jpg",
+      "bytes": 224896
+    },
+    {
+      "path": "assets/portraits/yaa.webp",
+      "bytes": 64726
+    },
+    {
+      "path": "assets/portraits/shaka.webp",
+      "bytes": 53696
+    },
+    {
+      "path": "assets/portraits/yennenga.webp",
+      "bytes": 59584
+    },
+    {
+      "path": "assets/stages/keta-anyako.webp",
+      "bytes": 178690
+    },
+    {
+      "path": "assets/portraits/ananse.webp",
+      "bytes": 68580
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 194
+    },
+    {
+      "path": "assets/stages/kumase-1900.webp",
+      "bytes": 280958
+    },
+    {
+      "path": "assets/portraits/tsali.webp",
+      "bytes": 78956
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 986
+    },
+    {
+      "path": "privacy.html",
+      "bytes": 33441
+    },
+    {
+      "path": "terms.html",
+      "bytes": 21664
+    },
+    {
+      "path": "assets/portraits/anokye.webp",
+      "bytes": 57378
+    },
+    {
+      "path": "assets/portraits/agorkoli.webp",
+      "bytes": 71840
+    },
+    {
+      "path": "assets/portraits/tohazie.webp",
+      "bytes": 70034
+    },
+    {
+      "path": "assets/portraits/oseitutu.webp",
+      "bytes": 63818
+    },
+    {
+      "path": "assets/portraits/jakpa.webp",
+      "bytes": 80362
+    },
+    {
+      "path": "assets/portraits/tackie.webp",
+      "bytes": 64176
+    },
+    {
+      "path": "assets/portraits/sundiata.webp",
+      "bytes": 78098
+    },
+    {
+      "path": "assets/portraits/oburumankoma.webp",
+      "bytes": 53860
+    },
+    {
+      "path": "assets/portraits/dode.webp",
+      "bytes": 60618
+    },
+    {
+      "path": "assets/portraits/oson.webp",
+      "bytes": 56958
+    },
+    {
+      "path": "assets/portraits/asebu-amanfi.webp",
+      "bytes": 80970
+    },
+    {
+      "path": "assets/portraits/odapagyan.webp",
+      "bytes": 51858
+    },
+    {
+      "path": "assets/portraits/amina.webp",
+      "bytes": 81328
+    },
+    {
+      "path": "assets/portraits/shango.webp",
+      "bytes": 80558
+    },
+    {
+      "path": "assets/portraits/agojie.webp",
+      "bytes": 74130
+    },
+    {
+      "path": "assets/portraits/ayikushie.webp",
+      "bytes": 57190
+    },
+    {
+      "path": "assets/portraits/asebu.webp",
+      "bytes": 80970
+    },
+    {
+      "path": "assets/menu/cards/cpu.webp",
+      "bytes": 45190
+    },
+    {
+      "path": "assets/menu/cards/two.webp",
+      "bytes": 58594
+    },
+    {
+      "path": "assets/${t}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${k(e",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${k(t",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${mo[t]}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${k(t[n]",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${a}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${k(e[t+3]",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${mo[e]}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${k(e[t]",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${n}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/dist-Dohoh47q.js",
+      "bytes": 7756
+    },
+    {
+      "path": "assets/jsQR-BSKOEQSg.js",
+      "bytes": 129981
+    },
+    {
+      "path": "${k(e)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${t}",
+      "bytes": 93883
+    },
+    {
+      "path": "${a}",
+      "bytes": 93883
+    },
+    {
+      "path": "CREDITS.txt",
+      "bytes": 18365
+    },
+    {
+      "path": "assets/native-B7O-yhhE.js",
+      "bytes": 4395
+    },
+    {
+      "path": "assets/esm-614gJvyl.js",
+      "bytes": 340
+    },
+    {
+      "path": "assets/stages/notse.webp",
+      "bytes": 120692
+    },
+    {
+      "path": "assets/stages/kakum-night.webp",
+      "bytes": 348374
+    },
+    {
+      "path": "assets/stages/cotonou-seafront_preview.webp",
+      "bytes": 222388
+    },
+    {
+      "path": "assets/stages/kwaman-1701.webp",
+      "bytes": 334882
+    },
+    {
+      "path": "assets/stages/feyiase-1701.webp",
+      "bytes": 304286
+    },
+    {
+      "path": "assets/stages/stallions-crossing.webp",
+      "bytes": 310648
+    },
+    {
+      "path": "assets/stages/oyo-plain.webp",
+      "bytes": 301588
+    },
+    {
+      "path": "assets/stages/water-place.webp",
+      "bytes": 330386
+    },
+    {
+      "path": "assets/stages/mouree-point.webp",
+      "bytes": 420126
+    },
+    {
+      "path": "assets/stages/fante-square.webp",
+      "bytes": 407752
+    },
+    {
+      "path": "assets/esm-D81xQHqy.js",
+      "bytes": 1896
+    },
+    {
+      "path": "assets/stages/zazzau-road.webp",
+      "bytes": 357476
+    },
+    {
+      "path": "assets/stages/mhlathuze.webp",
+      "bytes": 444796
+    },
+    {
+      "path": "assets/menu/cards/ranked.webp",
+      "bytes": 18896
+    },
+    {
+      "path": "assets/stages/mole-escarpment.webp",
+      "bytes": 412844
+    },
+    {
+      "path": "assets/stages/manden-road.webp",
+      "bytes": 374432
+    },
+    {
+      "path": "assets/stages/kinka-shore.webp",
+      "bytes": 338276
+    },
+    {
+      "path": "assets/menu/stockade.webp",
+      "bytes": 218316
+    },
+    {
+      "path": "assets/stages/great-accra-1625.webp",
+      "bytes": 415214
+    },
+    {
+      "path": "assets/anim/overrides.json",
+      "bytes": 359870
+    },
+    {
+      "path": "assets/stages/cotonou-seafront.webp",
+      "bytes": 217362
+    },
+    {
+      "path": "assets/props/agojie_cutlass.glb",
+      "bytes": 21720
+    },
+    {
+      "path": "assets/stages/keta-anyako_ground.webp",
+      "bytes": 118558
+    },
+    {
+      "path": "assets/stages/cotonou-seafront_ground.webp",
+      "bytes": 221378
+    },
+    {
+      "path": "assets/stages/kumase-1900_ground.webp",
+      "bytes": 242948
+    },
+    {
+      "path": "assets/stages/kakum-night_ground.webp",
+      "bytes": 180190
+    },
+    {
+      "path": "assets/stages/stallions-crossing_ground.webp",
+      "bytes": 342288
+    },
+    {
+      "path": "assets/stages/fante-square_ground.webp",
+      "bytes": 290174
+    },
+    {
+      "path": "assets/stages/water-place_ground.webp",
+      "bytes": 283090
+    },
+    {
+      "path": "assets/stages/oyo-plain_ground.webp",
+      "bytes": 347820
+    },
+    {
+      "path": "assets/stages/mouree-point_ground.webp",
+      "bytes": 315758
+    },
+    {
+      "path": "assets/models/osei-soldier.glb",
+      "bytes": 911964
+    },
+    {
+      "path": "assets/stages/mole-escarpment_ground.webp",
+      "bytes": 349930
+    },
+    {
+      "path": "assets/stages/mhlathuze_ground.webp",
+      "bytes": 317450
+    },
+    {
+      "path": "assets/stages/kinka-shore_ground.webp",
+      "bytes": 334260
+    },
+    {
+      "path": "assets/models/musket.glb",
+      "bytes": 88308
+    },
+    {
+      "path": "assets/stages/zazzau-road_ground.webp",
+      "bytes": 292222
+    },
+    {
+      "path": "assets/stages/great-accra-1625_ground.webp",
+      "bytes": 160650
+    },
+    {
+      "path": "assets/props/anokye_cutlass.glb",
+      "bytes": 56752
+    },
+    {
+      "path": "assets/stages/manden-road_ground.webp",
+      "bytes": 274534
+    },
+    {
+      "path": "assets/props/anokye_whisk.glb",
+      "bytes": 118004
+    },
+    {
+      "path": "assets/models/staff.glb",
+      "bytes": 51456
+    },
+    {
+      "path": "assets/props/silkcotton_bark.webp",
+      "bytes": 61918
+    },
+    {
+      "path": "assets/props/silkcotton_leaves.webp",
+      "bytes": 89008
+    },
+    {
+      "path": "assets/models/agojie-warrior-a.glb",
+      "bytes": 1133020
+    },
+    {
+      "path": "assets/props/anokye_stool.glb",
+      "bytes": 150096
+    },
+    {
+      "path": "assets/models/agojie-warrior-b.glb",
+      "bytes": 1270320
+    },
+    {
+      "path": "assets/models/jakpa_spear.glb",
+      "bytes": 195968
+    },
+    {
+      "path": "assets/props/oson_branch.glb",
+      "bytes": 60764
+    },
+    {
+      "path": "assets/models/yaa.glb",
+      "bytes": 2287052
+    },
+    {
+      "path": "assets/props/archery.glb",
+      "bytes": 55320
+    },
+    {
+      "path": "assets/models/tsali.glb",
+      "bytes": 2542952
+    },
+    {
+      "path": "assets/models/ananse.glb",
+      "bytes": 2365180
+    },
+    {
+      "path": "assets/models/oson.glb",
+      "bytes": 2217020
+    },
+    {
+      "path": "assets/models/asebu_sword.glb",
+      "bytes": 220968
+    },
+    {
+      "path": "assets/models/anokye.glb",
+      "bytes": 2366480
+    },
+    {
+      "path": "assets/models/odapagyan.glb",
+      "bytes": 2218012
+    },
+    {
+      "path": "assets/models/agojie.glb",
+      "bytes": 2130724
+    },
+    {
+      "path": "assets/models/oburumankoma.glb",
+      "bytes": 2404952
+    },
+    {
+      "path": "assets/models/asebu_rod.glb",
+      "bytes": 244560
+    },
+    {
+      "path": "assets/models/asebu_rock.glb",
+      "bytes": 162396
+    },
+    {
+      "path": "assets/models/tohazie.glb",
+      "bytes": 2547696
+    },
+    {
+      "path": "assets/models/asebu_tree.glb",
+      "bytes": 388764
+    },
+    {
+      "path": "assets/models/agorkoli.glb",
+      "bytes": 2557200
+    },
+    {
+      "path": "assets/models/tackie_sword.glb",
+      "bytes": 169644
+    },
+    {
+      "path": "assets/models/sundiata_sword.glb",
+      "bytes": 70668
+    },
+    {
+      "path": "assets/models/amina_spear.glb",
+      "bytes": 94952
+    },
+    {
+      "path": "assets/models/shaka.glb",
+      "bytes": 1695644
+    },
+    {
+      "path": "assets/models/amina_sabre.glb",
+      "bytes": 155076
+    },
+    {
+      "path": "assets/models/yennenga.glb",
+      "bytes": 2573948
+    },
+    {
+      "path": "assets/models/shango_axe.glb",
+      "bytes": 227088
+    },
+    {
+      "path": "assets/models/hawk.glb",
+      "bytes": 124352
+    },
+    {
+      "path": "assets/models/croc.glb",
+      "bytes": 266128
+    },
+    {
+      "path": "assets/stages/keta-anyako/gull.glb",
+      "bytes": 57608
+    },
+    {
+      "path": "assets/stages/keta-anyako/gullFly.glb",
+      "bytes": 74304
+    },
+    {
+      "path": "assets/stages/kakum-night/tarantula.glb",
+      "bytes": 203624
+    },
+    {
+      "path": "assets/models/asebu.glb",
+      "bytes": 2520580
+    },
+    {
+      "path": "assets/models/horse.glb",
+      "bytes": 172084
+    },
+    {
+      "path": "assets/models/whale.glb",
+      "bytes": 92512
+    },
+    {
+      "path": "assets/models/bull.glb",
+      "bytes": 582948
+    },
+    {
+      "path": "assets/models/elephant.glb",
+      "bytes": 288172
+    },
+    {
+      "path": "assets/models/eagle.glb",
+      "bytes": 90996
+    },
+    {
+      "path": "assets/models/oseitutu.glb",
+      "bytes": 3977600
+    },
+    {
+      "path": "assets/models/ayikushie.glb",
+      "bytes": 1720904
+    },
+    {
+      "path": "assets/models/wolfSpider.glb",
+      "bytes": 320764
+    },
+    {
+      "path": "assets/models/dode.glb",
+      "bytes": 2361368
+    },
+    {
+      "path": "assets/models/lion.glb",
+      "bytes": 255684
+    },
+    {
+      "path": "assets/models/shango.glb",
+      "bytes": 1879520
+    },
+    {
+      "path": "assets/models/tackie.glb",
+      "bytes": 2207948
+    },
+    {
+      "path": "assets/stages/feyiase-1701/cannon.glb",
+      "bytes": 82304
+    },
+    {
+      "path": "assets/stages/cotonou-seafront/amazon.webp",
+      "bytes": 116006
+    },
+    {
+      "path": "assets/stages/feyiase-1701/kola.webp",
+      "bytes": 76508
+    },
+    {
+      "path": "assets/stages/great-accra-1625/bowl.glb",
+      "bytes": 36488
+    },
+    {
+      "path": "assets/crowd/ewe-woman.glb",
+      "bytes": 557348
+    },
+    {
+      "path": "assets/crowd/asante-woman.glb",
+      "bytes": 566980
+    },
+    {
+      "path": "assets/crowd/ewe-man.glb",
+      "bytes": 632104
+    },
+    {
+      "path": "assets/models/sundiata.glb",
+      "bytes": 2273432
+    },
+    {
+      "path": "assets/crowd/asante-man.glb",
+      "bytes": 671864
+    },
+    {
+      "path": "assets/models/amina.glb",
+      "bytes": 2781052
+    },
+    {
+      "path": "assets/models/kotoko.glb",
+      "bytes": 830856
+    },
+    {
+      "path": "assets/stages/great-accra-1625/calabash.glb",
+      "bytes": 28520
+    },
+    {
+      "path": "assets/stages/keta-anyako/djembe.glb",
+      "bytes": 44776
+    },
+    {
+      "path": "assets/models/jakpa.glb",
+      "bytes": 2381476
+    },
+    {
+      "path": "assets/stages/great-accra-1625/jar.glb",
+      "bytes": 41816
+    },
+    {
+      "path": "assets/stages/keta-anyako/drum.glb",
+      "bytes": 72916
+    },
+    {
+      "path": "assets/stages/keta-anyako/post.glb",
+      "bytes": 30728
+    },
+    {
+      "path": "assets/stages/keta-anyako/pirogue.glb",
+      "bytes": 126512
+    },
+    {
+      "path": "assets/stages/kinka-shore/bench.glb",
+      "bytes": 48088
+    },
+    {
+      "path": "assets/stages/kinka-shore/calabash.glb",
+      "bytes": 28520
+    },
+    {
+      "path": "assets/stages/keta-anyako/palm.glb",
+      "bytes": 178620
+    },
+    {
+      "path": "assets/stages/kinka-shore/jar.glb",
+      "bytes": 41816
+    },
+    {
+      "path": "assets/stages/kwaman-1701/pot.glb",
+      "bytes": 14928
+    },
+    {
+      "path": "assets/stages/keta-anyako/drummer.glb",
+      "bytes": 356584
+    },
+    {
+      "path": "assets/stages/manden-road/hornbill.glb",
+      "bytes": 28992
+    },
+    {
+      "path": "assets/stages/manden-road/cliff.glb",
+      "bytes": 98572
+    },
+    {
+      "path": "assets/stages/mhlathuze/cow.glb",
+      "bytes": 189836
+    },
+    {
+      "path": "assets/stages/mhlathuze/granite.glb",
+      "bytes": 54692
+    },
+    {
+      "path": "assets/stages/mole-escarpment/antelope.glb",
+      "bytes": 104916
+    },
+    {
+      "path": "assets/stages/mouree-point/rock_a.glb",
+      "bytes": 119692
+    },
+    {
+      "path": "assets/stages/kwaman-1701/kumtree.webp",
+      "bytes": 187770
+    },
+    {
+      "path": "assets/stages/mouree-point/rock_b.glb",
+      "bytes": 96104
+    },
+    {
+      "path": "assets/stages/oyo-plain/firewood.glb",
+      "bytes": 49056
+    },
+    {
+      "path": "assets/email/akofena-logo.png",
+      "bytes": 36407
+    },
+    {
+      "path": "assets/stages/oyo-plain/granite.glb",
+      "bytes": 40512
+    },
+    {
+      "path": "assets/stages/zazzau-road/donkey.glb",
+      "bytes": 155672
+    },
+    {
+      "path": "assets/audio/manifest.json",
+      "bytes": 490088
+    },
+    {
+      "path": "assets/portraits/shango_key.webp",
+      "bytes": 176268
+    },
+    {
+      "path": "assets/portraits/tsali_key.webp",
+      "bytes": 216554
+    },
+    {
+      "path": "assets/kumase-v9WqU-Hr.js",
+      "bytes": 7877
+    },
+    {
+      "path": "assets/portraits/yaa_key.webp",
+      "bytes": 251946
+    },
+    {
+      "path": "assets/crowd-BDCUmBHQ.js",
+      "bytes": 9172
+    },
+    {
+      "path": "assets/kakum-Cd1EdqiP.js",
+      "bytes": 10714
+    },
+    {
+      "path": "assets/keta-BcoBdDam.js",
+      "bytes": 19774
+    },
+    {
+      "path": "assets/portraits/ananse_key.webp",
+      "bytes": 284470
+    },
+    {
+      "path": "assets/kwaman-BVqqyMeO.js",
+      "bytes": 4898
+    },
+    {
+      "path": "assets/feyiase-Cg5RHEBs.js",
+      "bytes": 4402
+    },
+    {
+      "path": "assets/notse-UW-43ItO.js",
+      "bytes": 2278
+    },
+    {
+      "path": "assets/portraits/anokye_key.webp",
+      "bytes": 284874
+    },
+    {
+      "path": "assets/fanteSquare-DUfwQOQK.js",
+      "bytes": 1920
+    },
+    {
+      "path": "assets/stallionsCrossing-BdvwoE0L.js",
+      "bytes": 1663
+    },
+    {
+      "path": "assets/portraits/tohazie_key.webp",
+      "bytes": 271400
+    },
+    {
+      "path": "assets/portraits/oseitutu_key.webp",
+      "bytes": 307220
+    },
+    {
+      "path": "assets/portraits/agorkoli_key.webp",
+      "bytes": 262642
+    },
+    {
+      "path": "assets/cotonouSeafront-BURynbvt.js",
+      "bytes": 3697
+    },
+    {
+      "path": "assets/waterPlace-BXCu1gJq.js",
+      "bytes": 5151
+    },
+    {
+      "path": "assets/homes-C_q-FrYO.js",
+      "bytes": 15781
+    },
+    {
+      "path": "assets/post-BWY0HAqs.js",
+      "bytes": 27331
+    },
+    {
+      "path": "assets/esm-De64tRo0.js",
+      "bytes": 21339
+    },
+    {
+      "path": "assets/updater-B2p6RtAC.js",
+      "bytes": 8005
+    },
+    {
+      "path": "assets/${r}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wn(e",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wE(t",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wE(r",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wn(t",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/t",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${e}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${eF(a",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${u}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wn(Bn(",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${Kt[t]}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wn(qG",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wn(W[e]",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/${wn(W[Qq(",
+      "bytes": 93883
+    },
+    {
+      "path": "${wn(r)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${l}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`yaa`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`ananse`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`tackie`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`yennenga`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`oseitutu`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`amina`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${e(`agorkoli`)}",
+      "bytes": 93883
+    },
+    {
+      "path": "${r}",
+      "bytes": 93883
+    },
+    {
+      "path": "${Kt[t]}",
+      "bytes": 93883
+    },
+    {
+      "path": "${wn(Bn())}",
+      "bytes": 93883
+    },
+    {
+      "path": "${wn(c[0])}",
+      "bytes": 93883
+    },
+    {
+      "path": "${wn(e)}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/icons/icon-maskable-192.png",
+      "bytes": 75923
+    },
+    {
+      "path": "${l",
+      "bytes": 93883
+    },
+    {
+      "path": "${wn(c[1])}",
+      "bytes": 93883
+    },
+    {
+      "path": "assets/web-CBryIF04.js",
+      "bytes": 361
+    },
+    {
+      "path": "assets/web-B9S835vZ.js",
+      "bytes": 8471
+    },
+    {
+      "path": "assets/web-CsxfUsTb.js",
+      "bytes": 364
+    },
+    {
+      "path": "legal.css",
+      "bytes": 4125
+    },
+    {
+      "path": "cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "bytes": 1239
+    },
+    {
+      "path": "assets/web-DRKAFCf7.js",
+      "bytes": 843
+    },
+    {
+      "path": "assets/web-DbTzUEf3.js",
+      "bytes": 1991
+    },
+    {
+      "path": "assets/audio/yaa/intro/asantewaa-taunt_e1.mp3",
+      "bytes": 42676
+    },
+    {
+      "path": "assets/audio/yaa/intro/asantewaa-talk_e1.mp3",
+      "bytes": 27316
+    },
+    {
+      "path": "assets/icons/icon-maskable-512.png",
+      "bytes": 453818
+    },
+    {
+      "path": "assets/audio/yaa/legend_art/asantewaa-signature_e1.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/yaa/reply/asantewaa-d3-okyere.mp3",
+      "bytes": 14326
+    },
+    {
+      "path": "assets/audio/yaa/special_goForward/asantewaa-ky3r3-ma-me-sen_e1.mp3",
+      "bytes": 14464
+    },
+    {
+      "path": "assets/audio/yaa/win_round/asantewaa-d3-okyere.mp3",
+      "bytes": 14326
+    },
+    {
+      "path": "assets/audio/yaa/win_round/asantewaa-win-1.mp3",
+      "bytes": 19968
+    },
+    {
+      "path": "assets/icons/icon-512.png",
+      "bytes": 394782
+    },
+    {
+      "path": "assets/audio/yaa/intro_vs_ananse/asantewaa-intro-2_e1.mp3",
+      "bytes": 32959
+    },
+    {
+      "path": "assets/audio/yaa/win_match/asantewaa-eny3-wo-ti_e1.mp3",
+      "bytes": 18853
+    },
+    {
+      "path": "assets/audio/yaa/win_match/asantewaa-win-2_e1.mp3",
+      "bytes": 24809
+    },
+    {
+      "path": "assets/audio/yaa/lose/asantewaa-loss.mp3",
+      "bytes": 17147
+    },
+    {
+      "path": "assets/audio/yaa/lose/asantewaa-talk_e1.mp3",
+      "bytes": 26689
+    },
+    {
+      "path": "assets/audio/yaa/intro_vs_tsali/asantewaa-taunt_e1.mp3",
+      "bytes": 42363
+    },
+    {
+      "path": "assets/audio/yaa/reply_vs_yaa/asantewaa-en3-y3-be-shwe_e1.mp3",
+      "bytes": 14778
+    },
+    {
+      "path": "assets/audio/yaa/reply_vs_ananse/asantewaa-eny3-wo-ti_e1.mp3",
+      "bytes": 19166
+    },
+    {
+      "path": "assets/audio/yaa/reply_vs_tsali/asantewaa-d3-okyere_e1.mp3",
+      "bytes": 12270
+    },
+    {
+      "path": "assets/audio/yaa/round_start/asantewaa-me-ne-bere_e1.mp3",
+      "bytes": 16345
+    },
+    {
+      "path": "assets/audio/yaa/select/asantewaa-select_e1.mp3",
+      "bytes": 18539
+    },
+    {
+      "path": "assets/audio/yaa/win_vs_tsali/asantewaa-s3-m3-kay3r3-wo_e1.mp3",
+      "bytes": 16972
+    },
+    {
+      "path": "assets/audio/yaa/win_vs_ananse/asantewaa-win-ananse_e1.mp3",
+      "bytes": 37661
+    },
+    {
+      "path": "assets/audio/yaa/special_signalShot/asantewaa-m3-bo-wo-tuo_e1.mp3",
+      "bytes": 13210
+    },
+    {
+      "path": "assets/audio/yaa/sfx_whoosh/fs475135.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/yaa/sfx_whoosh/fs422502.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/yaa/sfx_whoosh/fs422503.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/yaa/sfx_musket_shot/fs244345.mp3",
+      "bytes": 17599
+    },
+    {
+      "path": "assets/audio/yaa/sfx_musket_reload/fs153560.mp3",
+      "bytes": 8822
+    },
+    {
+      "path": "assets/audio/yaa/sfx_musket_shot/fs347647.mp3",
+      "bytes": 17599
+    },
+    {
+      "path": "assets/audio/yaa/sfx_musket_reload/fs442847.mp3",
+      "bytes": 9762
+    },
+    {
+      "path": "assets/audio/yaa/effort_light/fs252235.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/yaa/intro_vs_yaa/asantewaa-random.mp3",
+      "bytes": 39090
+    },
+    {
+      "path": "assets/audio/yaa/hurt_light/fs242622_pu1.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/yaa/hurt_light/fs252235_pu1.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/yaa/effort_medium/fs242623_pd1.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/yaa/effort_heavy/fs344004.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/yaa/hurt_heavy/asantewaa-hurt-1_e1.mp3",
+      "bytes": 11956
+    },
+    {
+      "path": "assets/audio/yaa/hurt_heavy/fs344004.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/yaa/hurt_heavy/asantewaa-hurt-2_e1.mp3",
+      "bytes": 8822
+    },
+    {
+      "path": "assets/audio/yaa/ko/fs241545_pd2.mp3",
+      "bytes": 16031
+    },
+    {
+      "path": "assets/audio/yaa/ko/asantewaa-pain_e1.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/yaa/knockdown/asantewaa-pain_e1.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/yaa/sfx_jump/fs559976_494797_pd1.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/yaa/sfx_jump/fs512677_494794_pd1.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/yaa/effort_light/fs242623.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/yaa/sfx_dash/fs521999_487869_pd1.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/yaa/sfx_dash/fs521999_487862_pd1.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/yaa/sfx_land/fs646659.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/yaa/sfx_land/fs646660.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/yaa/jump/fs252235_pu1.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/yaa/wakeup/asantewaa-meny3-bre-oo_e1.mp3",
+      "bytes": 15091
+    },
+    {
+      "path": "assets/audio/yaa/reply_vs_anokye/asantewaa-en3-y3-be-shwe_e1.mp3",
+      "bytes": 14778
+    },
+    {
+      "path": "assets/audio/ananse/sfx_whoosh/fs60013.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/ananse/sfx_whoosh/fs585257.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/ananse/sfx_whoosh/fs389590.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/ananse/sfx_whoosh/fs346373.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/ananse/sfx_web_shot/fs346373_590428.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/ananse/sfx_web_shot/fs60004_590431.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/ananse/sfx_web_trap/fs590429.mp3",
+      "bytes": 2239
+    },
+    {
+      "path": "assets/audio/ananse/sfx_web_trap/fs590430.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/ananse/sfx_web_trap/fs590425.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/ananse/sfx_web_trap/fs590433.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/ananse/effort_light/fs547203_pu2.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/ananse/effort_light/fs547202_pu2.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/ananse/effort_light/fs547201_pu2.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/ananse/effort_medium/fs547207_pu2.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/ananse/effort_medium/fs547206_pu2.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/ananse/effort_heavy/fs464485_pu2.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/ananse/effort_heavy/fs547205_pu2.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/ananse/hurt_light/fs547200_pu2.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/ananse/hurt_light/fs547209_pu2.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/ananse/hurt_light/fs547198_pu2.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/ananse/hurt_heavy/fs547208_pu2.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/ananse/hurt_heavy/fs547204_pu2.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/ananse/knockdown/fs547199_pu2.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/ananse/ko/fs416839_pu2.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/ananse/sfx_jump/fs559976_494792_pu2.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/ananse/knockdown/fs547204_pu2.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/ananse/sfx_dash/fs521999_487864_pu2.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/ananse/jump/fs808213_pu1.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/ananse/sfx_jump/fs512677_494797_pu2.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/ananse/sfx_swarm/fs175226_521869.mp3",
+      "bytes": 16972
+    },
+    {
+      "path": "assets/audio/ananse/sfx_land/fs646660_pu2.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/ananse/sfx_dash/fs521999_487869_pu2.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/ananse/sfx_land/fs646661_pu2.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/ananse/jump/fs808216_pu1.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/ananse/sfx_swarmCatch/fs623684_202108.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/ananse/sfx_swarm/fs874461_380769.mp3",
+      "bytes": 16972
+    },
+    {
+      "path": "assets/audio/ananse/sfx_swarmCatch/fs380769_634746.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/tsali/intro/tsali-intro.mp3",
+      "bytes": 37522
+    },
+    {
+      "path": "assets/audio/tsali/intro/tsali-intro_3.mp3",
+      "bytes": 33586
+    },
+    {
+      "path": "assets/audio/tsali/intro_vs_yaa/tsali-intro-vs-yaa.mp3",
+      "bytes": 48005
+    },
+    {
+      "path": "assets/audio/tsali/intro_vs_tsali/tsali-vs-anokye.mp3",
+      "bytes": 25122
+    },
+    {
+      "path": "assets/audio/tsali/reply/tsali-round-start.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/tsali/reply/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_ananse/tsali-intro.mp3",
+      "bytes": 38463
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_yaa/tsali-intro-vs-yaa.mp3",
+      "bytes": 48005
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_tsali/tsali-vs-anokye.mp3",
+      "bytes": 25122
+    },
+    {
+      "path": "assets/audio/tsali/round_start/tsali-round-start.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/tsali/select/tsali-select-v2.mp3",
+      "bytes": 20909
+    },
+    {
+      "path": "assets/audio/tsali/special_crocRide/croc-ride.mp3",
+      "bytes": 18401
+    },
+    {
+      "path": "assets/audio/tsali/special_hawkCall/tsali-hawk-call_2.mp3",
+      "bytes": 14464
+    },
+    {
+      "path": "assets/audio/tsali/legend_art/tsali-signature.mp3",
+      "bytes": 25297
+    },
+    {
+      "path": "assets/audio/tsali/win_match/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/win_match/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/win_round/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_yaa/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_ananse/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_yaa/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_tsali/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_ananse/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/lose/tsali-loss.mp3",
+      "bytes": 19655
+    },
+    {
+      "path": "assets/audio/tsali/sfx_whoosh/fs422504.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/tsali/sfx_whoosh/fs422506.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/tsali/sfx_whoosh/fs422507.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/sfx_whoosh/fs422509.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/sfx_whoosh/fs422510.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/sfx_whoosh/fs422512.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/tsali/sfx_bell/fs10457.mp3",
+      "bytes": 8195
+    },
+    {
+      "path": "assets/audio/tsali/sfx_bell/fs10464.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/tsali/sfx_water/fs398032.mp3",
+      "bytes": 16345
+    },
+    {
+      "path": "assets/audio/tsali/effort_light/fs547201_pd3.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/sfx_water/fs436792.mp3",
+      "bytes": 17599
+    },
+    {
+      "path": "assets/audio/tsali/effort_light/fs547202_pd3.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/tsali/sfx_water/fs442773.mp3",
+      "bytes": 17599
+    },
+    {
+      "path": "assets/audio/tsali/effort_light/fs547206_pd3.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/tsali/effort_heavy/fs547205_pd3.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/tsali/effort_medium/fs547203_pd3.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/effort_heavy/fs464485_pd3.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/tsali/effort_medium/fs547207_pd3.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/tsali/hurt_light/fs547209_pd3.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/tsali/hurt_light/fs547198_pd3.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/hurt_light/fs547200_pd3.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/hurt_light/tsali-hurt-1.mp3",
+      "bytes": 13524
+    },
+    {
+      "path": "assets/audio/tsali/hurt_heavy/fs547204_pd3.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/tsali/hurt_heavy/fs547208_pd3.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tsali/knockdown/fs547199_pd3.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/tsali/knockdown/tsali-hurt-2.mp3",
+      "bytes": 13524
+    },
+    {
+      "path": "assets/audio/tsali/knockdown/fs547208_pd3.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tsali/ko/fs416838_pd3.mp3",
+      "bytes": 11329
+    },
+    {
+      "path": "assets/audio/tsali/ko/tsali-lose.mp3",
+      "bytes": 20107
+    },
+    {
+      "path": "assets/audio/tsali/sfx_jump/fs512677_494792_pd3.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/tsali/sfx_dash/fs521999_487866_pd3.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tsali/sfx_jump/fs559976_494793_pd3.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/tsali/sfx_dash/fs521999_487862_pd3.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tsali/sfx_land/fs646659_pd2.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/jump/fs808216_pd3.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tsali/jump/fs680314_pd3.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tsali/sfx_land/fs646663_pd2.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_anokye/tsali-vs-anokye.mp3",
+      "bytes": 25122
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_anokye/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/intro_vs_anokye/tsali-vs-anokye.mp3",
+      "bytes": 25122
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_anokye/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/intro_vs_oseitutu/tsali-king-of-kings.mp3",
+      "bytes": 24182
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_oseitutu/tsali-king-of-kings.mp3",
+      "bytes": 24182
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_oseitutu/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_oseitutu/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/intro_vs_agorkoli/tsali-vs-agorkoli.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_agorkoli/tsali-vs-agorkoli.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/tsali/reply_vs_agorkoli/tsali-king-of-kings.mp3",
+      "bytes": 24182
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_agorkoli/tsali-win.mp3",
+      "bytes": 32645
+    },
+    {
+      "path": "assets/audio/tsali/win_vs_agorkoli/tsali-victory.mp3",
+      "bytes": 45359
+    },
+    {
+      "path": "assets/audio/tsali/stuck/tsali-hurt-1.mp3",
+      "bytes": 13524
+    },
+    {
+      "path": "assets/audio/anokye/effort_light/fs547201_pd3_low.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/anokye/effort_medium/fs547203_pd3_low.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/anokye/effort_light/fs547202_pd3_low.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/anokye/effort_medium/fs547207_pd3_low.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/anokye/effort_light/fs547206_pd3_low.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/anokye/effort_heavy/fs547205_pd3_low.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/anokye/effort_heavy/fs464485_pd3_low.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/anokye/hurt_light/fs547209_pd3_low.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/anokye/hurt_light/fs547198_pd3_low.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/anokye/hurt_light/fs547200_pd3_low.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/anokye/hurt_heavy/fs547204_pd3_low.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/anokye/hurt_heavy/fs547208_pd3_low.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/anokye/knockdown/fs547199_pd3_low.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/anokye/knockdown/fs547208_pd3_low.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/anokye/jump/fs808216_pd3_low.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/anokye/jump/fs680314_pd3_low.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/anokye/sfx_rain/fs728736.mp3",
+      "bytes": 82487
+    },
+    {
+      "path": "assets/audio/anokye/ko/exhale_low.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/anokye/sfx_thunder/fs2689.mp3",
+      "bytes": 87189
+    },
+    {
+      "path": "assets/audio/anokye/sfx_thunder/fs436790.mp3",
+      "bytes": 50827
+    },
+    {
+      "path": "assets/audio/anokye/sfx_thunder_far/fs436794.mp3",
+      "bytes": 87189
+    },
+    {
+      "path": "assets/audio/anokye/sfx_thunder_far/fs672776.mp3",
+      "bytes": 90951
+    },
+    {
+      "path": "assets/audio/anokye/sfx_stool/fs512389_503134.mp3",
+      "bytes": 42676
+    },
+    {
+      "path": "assets/audio/anokye/sfx_stool/fs856174_503134.mp3",
+      "bytes": 36720
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_light/fs547201_pd5_deep.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_light/fs547202_pd5_deep.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_medium/fs547203_pd5_deep.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_light/fs547206_pd5_deep.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_heavy/fs464485_pd5_deep.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_medium/fs547207_pd5_deep.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/oseitutu/effort_heavy/fs547205_pd5_deep.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/oseitutu/hurt_light/fs547198_pd5_deep.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/oseitutu/hurt_light/fs547200_pd5_deep.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/oseitutu/knockdown/fs547208_pd5_deep.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/oseitutu/hurt_heavy/fs547208_pd5_deep.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/oseitutu/hurt_heavy/fs547204_pd5_deep.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/oseitutu/hurt_light/fs547209_pd5_deep.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/oseitutu/jump/fs680314_pd5_deep.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/oseitutu/ko/fs416838_pd5_deep.mp3",
+      "bytes": 11329
+    },
+    {
+      "path": "assets/audio/oseitutu/jump/fs808216_pd5_deep.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/agorkoli/intro/agokoli-intro.mp3",
+      "bytes": 23643
+    },
+    {
+      "path": "assets/audio/oseitutu/knockdown/fs547199_pd5_deep.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/agorkoli/intro/AUDIO-2026-10-13-19-56-34_2.mp3",
+      "bytes": 21222
+    },
+    {
+      "path": "assets/audio/agorkoli/intro_vs_yaa/agokoli-intro-to-yaa.mp3",
+      "bytes": 25371
+    },
+    {
+      "path": "assets/audio/agorkoli/intro_vs_ananse/agokoli-intro.mp3",
+      "bytes": 23643
+    },
+    {
+      "path": "assets/audio/agorkoli/intro_vs_tsali/agokoli-intro.mp3",
+      "bytes": 23643
+    },
+    {
+      "path": "assets/audio/agorkoli/intro_vs_anokye/agokoli-intro.mp3",
+      "bytes": 23643
+    },
+    {
+      "path": "assets/audio/agorkoli/intro_vs_oseitutu/agokoli-intro.mp3",
+      "bytes": 23643
+    },
+    {
+      "path": "assets/audio/agorkoli/reply/argokoli-reply.mp3",
+      "bytes": 22491
+    },
+    {
+      "path": "assets/audio/agorkoli/reply_vs_yaa/agokoli-intro-to-yaa.mp3",
+      "bytes": 25371
+    },
+    {
+      "path": "assets/audio/agorkoli/reply_vs_tsali/AUDIO-2026-10-13-19-56-33.mp3",
+      "bytes": 29372
+    },
+    {
+      "path": "assets/audio/agorkoli/reply_vs_ananse/argokoli-reply.mp3",
+      "bytes": 22491
+    },
+    {
+      "path": "assets/audio/agorkoli/reply_vs_anokye/argokoli-reply.mp3",
+      "bytes": 22491
+    },
+    {
+      "path": "assets/audio/agorkoli/reply_vs_oseitutu/argokoli-reply.mp3",
+      "bytes": 22491
+    },
+    {
+      "path": "assets/audio/agorkoli/select/AUDIO-2026-10-13-19-56-34.mp3",
+      "bytes": 22162
+    },
+    {
+      "path": "assets/audio/agorkoli/reply_vs_agorkoli/argokoli-reply.mp3",
+      "bytes": 22491
+    },
+    {
+      "path": "assets/audio/agorkoli/select/AUDIO-2026-10-13-20-53-40_4.mp3",
+      "bytes": 19655
+    },
+    {
+      "path": "assets/audio/agorkoli/special_quakeStomp/AUDIO-2026-10-13-19-56-34.mp3",
+      "bytes": 22162
+    },
+    {
+      "path": "assets/audio/agorkoli/special_thornMortar/AUDIO-2026-10-13-20-53-40.mp3",
+      "bytes": 12131
+    },
+    {
+      "path": "assets/audio/agorkoli/special_labour/AUDIO-2026-10-13-21-07-28.mp3",
+      "bytes": 16520
+    },
+    {
+      "path": "assets/audio/agorkoli/special_royalDecree/AUDIO-2026-10-13-20-53-40.mp3",
+      "bytes": 12131
+    },
+    {
+      "path": "assets/audio/agorkoli/special_wallAhead/AUDIO-2026-10-13-19-56-34_3.mp3",
+      "bytes": 18714
+    },
+    {
+      "path": "assets/audio/agorkoli/legend_art/AUDIO-2026-10-13-20-53-40_3.mp3",
+      "bytes": 16833
+    },
+    {
+      "path": "assets/audio/agorkoli/special_wallMid/AUDIO-2026-10-13-20-53-39.mp3",
+      "bytes": 12758
+    },
+    {
+      "path": "assets/audio/agorkoli/win_match/AUDIO-2026-10-13-20-53-50.mp3",
+      "bytes": 32507
+    },
+    {
+      "path": "assets/audio/agorkoli/lose/AUDIO-2026-10-13-20-53-39_2.mp3",
+      "bytes": 10251
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_light/fs547201_pd6_bass.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_light/fs547202_pd6_bass.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_light/fs547206_pd6_bass.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_medium/fs547203_pd6_bass.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_medium/fs547207_pd6_bass.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_heavy/fs464485_pd6_bass.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/agorkoli/effort_heavy/fs547205_pd6_bass.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/agorkoli/hurt_light/fs547198_pd6_bass.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/agorkoli/hurt_light/fs547200_pd6_bass.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/agorkoli/hurt_light/fs547209_pd6_bass.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/agorkoli/hurt_heavy/fs547204_pd6_bass.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/agorkoli/hurt_heavy/fs547208_pd6_bass.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/agorkoli/knockdown/fs547199_pd6_bass.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/agorkoli/knockdown/fs547208_pd6_bass.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/agorkoli/jump/fs680314_pd6_bass.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/agorkoli/jump/fs808216_pd6_bass.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/agorkoli/ko/AUDIO-2026-10-13-20-53-39_2.mp3",
+      "bytes": 10251
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_spear_throw/fs855844.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_spear_throw/fs855844_lo.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_spear_back/fs326301.mp3",
+      "bytes": 10389
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_spear_back/fs532234.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_bull/fs175356_867483_v2.mp3",
+      "bytes": 38288
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_bull/fs175356_867549_v2.mp3",
+      "bytes": 37661
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_ram/fs504626_175356_867549.mp3",
+      "bytes": 18853
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_ram/fs364690_175356.mp3",
+      "bytes": 17285
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_bellow/fs827111_867483_e1.mp3",
+      "bytes": 31391
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_bellow/fs202072_867483_v2.mp3",
+      "bytes": 26063
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_dust/fs825860.mp3",
+      "bytes": 40482
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_dust/fs738085.mp3",
+      "bytes": 26063
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_stomp/fs504626_149966.mp3",
+      "bytes": 18853
+    },
+    {
+      "path": "assets/audio/agorkoli/ko/fs416838_pd6_bass.mp3",
+      "bytes": 11329
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_stomp/fs364690_149966.mp3",
+      "bytes": 15091
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_chest/fs125539_659911.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_chest/fs659911_lo.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_jump/fs512677_494794_p92.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_dash/fs521999_487862_p92.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_dash/fs521999_487869_p92.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_land/fs646660_p92.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_jump/fs559976_494797_p92.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_land/fs646659_p92.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_whoosh/fs422504_p95.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_whoosh/fs422506_p95.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tohazie/sfx_whoosh/fs422507_p95.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_seaRush/fs615750_fs426075_b.mp3",
+      "bytes": 60544
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_seaRush/fs615750_fs426075_a.mp3",
+      "bytes": 60544
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_wave/fs615750_3s.mp3",
+      "bytes": 31078
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_wave/fs615750_27s.mp3",
+      "bytes": 31078
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_wave/fs615750_64s.mp3",
+      "bytes": 31078
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_whaleSplash/fs484197_deep.mp3",
+      "bytes": 73083
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_splash/fs484197_dive.mp3",
+      "bytes": 29511
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_surf/fs441852.mp3",
+      "bytes": 38601
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_surf/fs442944.mp3",
+      "bytes": 46438
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_fish/fs389987.mp3",
+      "bytes": 11956
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_fish/fs321489.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_breach/fs469608.mp3",
+      "bytes": 24809
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_breach/fs637823.mp3",
+      "bytes": 32018
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_jump/fs559976_494797_p85.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_jump/fs512677_494794_p85.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_dash/fs521999_487869_p85.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_dash/fs521999_487862_p85.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_land/fs646660_p85.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_land/fs646659_p85.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_whoosh/fs422502_p85.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/oburumankoma/sfx_whoosh/fs422503_p85.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_gust/fs569109.mp3",
+      "bytes": 20107
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_gust/fs683096.mp3",
+      "bytes": 13837
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_wings/fs572216_a.mp3",
+      "bytes": 9762
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_wings/fs572216_b.mp3",
+      "bytes": 10076
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_wings/fs670509.mp3",
+      "bytes": 11016
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_eagle/fs556575.mp3",
+      "bytes": 15091
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_eagle/fs479610_b.mp3",
+      "bytes": 17599
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_eagle/fs479610_a.mp3",
+      "bytes": 18226
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_jump/fs559976_494797_p108.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_jump/fs512677_494794_p108.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_dash/fs521999_487862_p108.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_dash/fs521999_487869_p108.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_land/fs646660_p108.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_land/fs646659_p108.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_whoosh/fs585257_p105.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/odapagyan/sfx_whoosh/fs389590_p105.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/oson/select/I_m_like_a_rock.mp3",
+      "bytes": 15218
+    },
+    {
+      "path": "assets/audio/oson/legend_art/get_out.mp3",
+      "bytes": 59893
+    },
+    {
+      "path": "assets/audio/oson/win_round/You_will_visit_your_grave_today.mp3",
+      "bytes": 34026
+    },
+    {
+      "path": "assets/audio/oson/win_match/Sorry_for_you.mp3",
+      "bytes": 29638
+    },
+    {
+      "path": "assets/audio/oson/knockdown/oson-knocked.mp3",
+      "bytes": 16118
+    },
+    {
+      "path": "assets/audio/oson/sfx_branch/fs719638_672572.mp3",
+      "bytes": 25749
+    },
+    {
+      "path": "assets/audio/oson/sfx_branch/fs672572_719638.mp3",
+      "bytes": 18226
+    },
+    {
+      "path": "assets/audio/oson/sfx_stomp/fs721601.mp3",
+      "bytes": 9135
+    },
+    {
+      "path": "assets/audio/oson/sfx_stomp/fs457531_b.mp3",
+      "bytes": 15718
+    },
+    {
+      "path": "assets/audio/oson/sfx_trumpet/fs527845.mp3",
+      "bytes": 15405
+    },
+    {
+      "path": "assets/audio/oson/sfx_trumpet/fs819668_a.mp3",
+      "bytes": 11016
+    },
+    {
+      "path": "assets/audio/oson/sfx_trumpet/fs819668_b.mp3",
+      "bytes": 21047
+    },
+    {
+      "path": "assets/audio/oson/sfx_jump/fs559976_494797_p82.mp3",
+      "bytes": 8195
+    },
+    {
+      "path": "assets/audio/oson/sfx_jump/fs512677_494794_p82.mp3",
+      "bytes": 8195
+    },
+    {
+      "path": "assets/audio/oson/sfx_dash/fs521999_487862_p82.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/oson/sfx_dash/fs521999_487869_p82.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/oson/sfx_land/fs646660_p82.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/oson/sfx_land/fs646659_p82.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/oson/sfx_whoosh/fs60013_p85.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/oson/sfx_whoosh/fs475135_p85.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/agojie/sfx_parry/fs326868.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/agojie/sfx_parry/fs364531.mp3",
+      "bytes": 9135
+    },
+    {
+      "path": "assets/audio/agojie/sfx_cutlass/fs263595_a.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/agojie/sfx_cutlass/fs403235.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/agojie/sfx_cutlass/fs263595_b.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/agojie/sfx_cutlass/fs507466.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/agojie/sfx_jump/fs559976_494797_p106.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/agojie/sfx_jump/fs512677_494794_p106.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/agojie/sfx_dash/fs521999_487862_p106.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/agojie/sfx_land/fs646659_p106.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/agojie/sfx_dash/fs521999_487869_p106.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/agojie/sfx_land/fs646660_p106.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_hooves/fs175356_a.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_hooves/fs564628_a.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_neigh/fs59569_whinny.mp3",
+      "bytes": 24809
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_bow/fs511490.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_neigh/fs510903_high.mp3",
+      "bytes": 21360
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_bow/fs394180.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_whistle/fs320140.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_whistle/fs411638_b.mp3",
+      "bytes": 11016
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_jump/fs559976_494797_p110.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_dash/fs521999_487862_p110.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_jump/fs512677_494794_p110.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_dash/fs521999_487869_p110.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_land/fs646660_p110.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_land/fs646659_p110.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_whoosh/fs60013_p110.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shaka/sfx_shield/fs111739.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_whoosh/fs585257_p110.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/shaka/sfx_shield/fs659911.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/shaka/sfx_spear/fs420668.mp3",
+      "bytes": 2552
+    },
+    {
+      "path": "assets/audio/shaka/sfx_spear/fs492027.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/shaka/sfx_spear/fs719637.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/shaka/sfx_spear/fs352719.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/shaka/sfx_spear/fs728718.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/yennenga/sfx_whistle/fs411638_a.mp3",
+      "bytes": 11329
+    },
+    {
+      "path": "assets/audio/shaka/sfx_spear/fs427979.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shaka/sfx_charge/fs555246.mp3",
+      "bytes": 9135
+    },
+    {
+      "path": "assets/audio/shaka/sfx_charge/fs719865.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/shaka/sfx_surge/fs244926_447947.mp3",
+      "bytes": 16031
+    },
+    {
+      "path": "assets/audio/shaka/sfx_surge/fs447947.mp3",
+      "bytes": 15405
+    },
+    {
+      "path": "assets/audio/shaka/sfx_jump/fs559976_494797_p93.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/shaka/sfx_jump/fs512677_494794_p93.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/shaka/sfx_dash/fs521999_487862_p93.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shaka/sfx_dash/fs521999_487869_p93.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shaka/sfx_land/fs646660_p93.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/shaka/sfx_land/fs646659_p93.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/asebu/sfx_jump/fs742955.mp3",
+      "bytes": 15405
+    },
+    {
+      "path": "assets/audio/asebu/sfx_jump/fs523978.mp3",
+      "bytes": 11956
+    },
+    {
+      "path": "assets/audio/asebu/sfx_land/fs536803.mp3",
+      "bytes": 19793
+    },
+    {
+      "path": "assets/audio/asebu/sfx_land/fs457531.mp3",
+      "bytes": 22928
+    },
+    {
+      "path": "assets/audio/asebu/sfx_footstep/fs812538_1.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/asebu/sfx_footstep/fs812538_2.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/asebu/sfx_footstep/fs812538_3.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/asebu/sfx_footstep/fs584891.mp3",
+      "bytes": 8822
+    },
+    {
+      "path": "assets/audio/asebu/sfx_dash/fs504383_523978.mp3",
+      "bytes": 8508
+    },
+    {
+      "path": "assets/audio/asebu/sfx_dash/fs813533_742955.mp3",
+      "bytes": 9135
+    },
+    {
+      "path": "assets/audio/asebu/sfx_whoosh/fs743004.mp3",
+      "bytes": 11329
+    },
+    {
+      "path": "assets/audio/asebu/sfx_whoosh/fs237980.mp3",
+      "bytes": 14778
+    },
+    {
+      "path": "assets/audio/asebu/sfx_hit/fs369326_a.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/asebu/sfx_hit/fs369326_b.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/asebu/sfx_hit/fs388021.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/asebu/sfx_hit/fs434781.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/asebu/sfx_slam/fs149966_366090.mp3",
+      "bytes": 37974
+    },
+    {
+      "path": "assets/audio/asebu/sfx_slam/fs366090_640204.mp3",
+      "bytes": 36720
+    },
+    {
+      "path": "assets/audio/asebu/sfx_rock/fs109360.mp3",
+      "bytes": 28884
+    },
+    {
+      "path": "assets/audio/asebu/sfx_sword/fs522701.mp3",
+      "bytes": 13210
+    },
+    {
+      "path": "assets/audio/asebu/sfx_sword/fs583307.mp3",
+      "bytes": 13837
+    },
+    {
+      "path": "assets/audio/asebu/sfx_cut/fs334167.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/asebu/sfx_cut/fs558826.mp3",
+      "bytes": 27630
+    },
+    {
+      "path": "assets/audio/asebu/sfx_tree/fs183450_82722.mp3",
+      "bytes": 23555
+    },
+    {
+      "path": "assets/audio/asebu/sfx_tree/fs183450_82722_b.mp3",
+      "bytes": 15091
+    },
+    {
+      "path": "assets/audio/asebu/sfx_treeHit/fs139952.mp3",
+      "bytes": 35153
+    },
+    {
+      "path": "assets/audio/asebu/sfx_treeHit/fs494071.mp3",
+      "bytes": 36720
+    },
+    {
+      "path": "assets/audio/asebu/sfx_rod/fs640204_258341.mp3",
+      "bytes": 25122
+    },
+    {
+      "path": "assets/audio/asebu/sfx_rod/fs351312_640204.mp3",
+      "bytes": 22614
+    },
+    {
+      "path": "assets/audio/asebu/sfx_rock/fs522099.mp3",
+      "bytes": 17912
+    },
+    {
+      "path": "assets/audio/asebu/sfx_rockBreak/fs524312.mp3",
+      "bytes": 21360
+    },
+    {
+      "path": "assets/audio/asebu/sfx_rockBreak/fs222521.mp3",
+      "bytes": 38601
+    },
+    {
+      "path": "assets/audio/asebu/sfx_invoke/fs846434.mp3",
+      "bytes": 18853
+    },
+    {
+      "path": "assets/audio/asebu/sfx_invoke/fs258341_846434.mp3",
+      "bytes": 15091
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_shield/fs810889_a.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_shield/fs288943.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_shield/fs810889_b.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_sabre/fs732709_a.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_sabre/fs732709_b.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_sabre/fs733890.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_hit/fs574820.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_hit/fs441666.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_jump/fs512677_494794_p95.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_jump/fs559976_494797_p95.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_land/fs646659_p95.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_dash/fs521999_487869_p95.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_dash/fs521999_487862_p95.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/ayikushie/sfx_land/fs646660_p95.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/shango/sfx_spark/fs396470_a.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/shango/sfx_spark/fs396470_b.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shango/sfx_spark/fs210878.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/shango/sfx_spark/fs94128.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/shango/sfx_blast/fs840628.mp3",
+      "bytes": 35153
+    },
+    {
+      "path": "assets/audio/shango/sfx_blast/fs728157.mp3",
+      "bytes": 16658
+    },
+    {
+      "path": "assets/audio/shango/sfx_mantle/fs536741.mp3",
+      "bytes": 14464
+    },
+    {
+      "path": "assets/audio/shango/sfx_mantle/fs367455.mp3",
+      "bytes": 20107
+    },
+    {
+      "path": "assets/audio/shango/sfx_shock/fs189630_265247.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/shango/sfx_shock/fs265247.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/shango/sfx_stormFront/fs362975_396470.mp3",
+      "bytes": 17599
+    },
+    {
+      "path": "assets/audio/shango/sfx_stormFront/fs449013_210878.mp3",
+      "bytes": 22301
+    },
+    {
+      "path": "assets/audio/shango/sfx_axeThrow/fs434098_396470.mp3",
+      "bytes": 16345
+    },
+    {
+      "path": "assets/audio/shango/sfx_axeThrow/fs719638.mp3",
+      "bytes": 18853
+    },
+    {
+      "path": "assets/audio/shango/sfx_catch/fs658247.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/shango/sfx_catch/fs434979.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/shango/sfx_whoosh/fs555457_a.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shango/sfx_whoosh/fs555457_b.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/shango/sfx_whoosh/fs514162.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/shango/sfx_hit/fs676468_94128.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/shango/sfx_whoosh/fs535359.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/shango/sfx_hit/fs114683_189630.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/shango/sfx_hit/fs676468_396470.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/shango/sfx_jump/fs559976_494797_p90.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/shango/sfx_jump/fs512677_494794_p90.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/shango/sfx_dash/fs521999_487862_p90.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shango/sfx_dash/fs521999_487869_p90.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/shango/sfx_land/fs646660_p90.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_charge/fs816792_555246.mp3",
+      "bytes": 19480
+    },
+    {
+      "path": "assets/audio/shango/sfx_land/fs646659_p90.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_charge/fs816792_569109.mp3",
+      "bytes": 20107
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_jump/fs512677_494794_p95.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_dash/fs521999_487862_p95.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_dash/fs521999_487869_p95.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_jump/fs559976_494797_p95.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_lanceWind/fs632344_555246.mp3",
+      "bytes": 13837
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_lanceWind/fs632344_569109.mp3",
+      "bytes": 13837
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_land/fs646659_p95.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_plant/fs584891_386796.mp3",
+      "bytes": 9449
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_land/fs646660_p95.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_rope/fs337668_719638.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_plant/fs640204_386796.mp3",
+      "bytes": 9762
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_rope/fs337668_719638_b.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_spear_back/fs658247.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_spear_back/fs658247_532234.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_spear_throw/fs394180.mp3",
+      "bytes": 8822
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_spear_throw/fs855844_394180.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_spear_thrust/fs706676_481953.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_spear_thrust/fs855844_676468.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_hit/fs395365_586841.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_topple/fs584891_183450_b.mp3",
+      "bytes": 9762
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_topple/fs584891_183450.mp3",
+      "bytes": 9762
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_hit/fs395373_125539.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/jakpa/sfx_hit/fs676468_395365.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/tackie/intro/rec_1792603003745_e2.mp3",
+      "bytes": 50199
+    },
+    {
+      "path": "assets/audio/tackie/reply/rec_1792602974740_e2.mp3",
+      "bytes": 48945
+    },
+    {
+      "path": "assets/audio/tackie/select/rec_1792600765803_e1.mp3",
+      "bytes": 27211
+    },
+    {
+      "path": "assets/audio/tackie/special_musketShot/rec_1792602014986_e1.mp3",
+      "bytes": 30973
+    },
+    {
+      "path": "assets/audio/tackie/special_dangmeVolley/rec_1792602283230_e1.mp3",
+      "bytes": 35570
+    },
+    {
+      "path": "assets/audio/tackie/special_ironWall/rec_1792601606626_e1.mp3",
+      "bytes": 50199
+    },
+    {
+      "path": "assets/audio/tackie/special_ironWall/rec_1792601693346_e1.mp3",
+      "bytes": 28883
+    },
+    {
+      "path": "assets/audio/tackie/special_rollFire/rec_1792602038834_e1.mp3",
+      "bytes": 30973
+    },
+    {
+      "path": "assets/audio/tackie/special_flankingManeuver/rec_1792602371742_e1.mp3",
+      "bytes": 33898
+    },
+    {
+      "path": "assets/audio/tackie/special_katamansoThunder/rec_1792602412403_e1.mp3",
+      "bytes": 31808
+    },
+    {
+      "path": "assets/audio/tackie/legend_art/rec_1792601481084_e1.mp3",
+      "bytes": 51035
+    },
+    {
+      "path": "assets/audio/tackie/win_round/rec_1792602578149_e2.mp3",
+      "bytes": 20106
+    },
+    {
+      "path": "assets/audio/tackie/win_match/rec_1792602606444_e2.mp3",
+      "bytes": 59812
+    },
+    {
+      "path": "assets/audio/tackie/sfx_dash/fs521999_487862_p97.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tackie/sfx_dash/fs521999_487869_p97.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tackie/sfx_ghost/fs742943_389987.mp3",
+      "bytes": 11016
+    },
+    {
+      "path": "assets/audio/tackie/sfx_ghost/fs742943_b.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/tackie/sfx_jump/fs512677_494794_p97.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/tackie/sfx_katamanso/fs351312_840628.mp3",
+      "bytes": 20734
+    },
+    {
+      "path": "assets/audio/tackie/sfx_jump/fs559976_494797_p97.mp3",
+      "bytes": 6941
+    },
+    {
+      "path": "assets/audio/tackie/sfx_katamanso/fs640204_840628.mp3",
+      "bytes": 23241
+    },
+    {
+      "path": "assets/audio/tackie/sfx_land/fs646659_p97.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tackie/sfx_land/fs646660_p97.mp3",
+      "bytes": 2866
+    },
+    {
+      "path": "assets/audio/tackie/sfx_musket_shot/fs675618.mp3",
+      "bytes": 13837
+    },
+    {
+      "path": "assets/audio/tackie/sfx_rout/fs209546_675618.mp3",
+      "bytes": 32018
+    },
+    {
+      "path": "assets/audio/tackie/sfx_parry/fs518992.mp3",
+      "bytes": 7881
+    },
+    {
+      "path": "assets/audio/tackie/sfx_parry/fs364531.mp3",
+      "bytes": 9762
+    },
+    {
+      "path": "assets/audio/tackie/sfx_sabre/fs441666.mp3",
+      "bytes": 6000
+    },
+    {
+      "path": "assets/audio/tackie/sfx_sabre/fs442903.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tackie/sfx_sabre/fs840717.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/tackie/sfx_spell/fs176741.mp3",
+      "bytes": 12897
+    },
+    {
+      "path": "assets/audio/tackie/sfx_spell/fs847621.mp3",
+      "bytes": 17285
+    },
+    {
+      "path": "assets/audio/tackie/sfx_volley/fs244345_675618_675623.mp3",
+      "bytes": 20734
+    },
+    {
+      "path": "assets/audio/tackie/sfx_volley/fs675618_244345_347647.mp3",
+      "bytes": 19480
+    },
+    {
+      "path": "assets/audio/tackie/sfx_hit/fs442903_395373.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/tackie/sfx_hit/fs411122_574820.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/tackie/sfx_hit/fs504615_586841.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/tackie/hurt_light/rec_1792602678139_e1.mp3",
+      "bytes": 25957
+    },
+    {
+      "path": "assets/audio/tackie/hurt_heavy/rec_1792602696400_e1.mp3",
+      "bytes": 24285
+    },
+    {
+      "path": "assets/audio/tackie/knockdown/rec_1792602759539_e1.mp3",
+      "bytes": 29719
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barSwing/fs421094.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barSwing/fs593490_421094.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barSwing/fs855833.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barSlam/fs640204_222521.mp3",
+      "bytes": 15718
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barSlam/fs640204_351312.mp3",
+      "bytes": 15405
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_dash/fs521999_487862_p90.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_dash/fs521999_487869_p90.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_dust/fs738085_326301.mp3",
+      "bytes": 10389
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_jump/fs512677_494794_p90.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_jump/fs559976_494797_p90.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_land/fs646659_p90.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_crater/fs351312_366090.mp3",
+      "bytes": 28884
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_land/fs646660_p90.mp3",
+      "bytes": 3179
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_dust/fs569109_326301.mp3",
+      "bytes": 11643
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_crater/fs640204_366090_149966.mp3",
+      "bytes": 28884
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_lionBite/fs467701_263115.mp3",
+      "bytes": 11956
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_lionBite/fs467701_270383_b.mp3",
+      "bytes": 9449
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_spur/fs529925_270589.mp3",
+      "bytes": 11016
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_spur/fs529925_270589_b.mp3",
+      "bytes": 13524
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_sword/fs522701.mp3",
+      "bytes": 8508
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_lionBite/fs467701_270383.mp3",
+      "bytes": 8822
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_hit/fs442903_586841.mp3",
+      "bytes": 5060
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_hit/fs411122_586841.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_roar/fs212764.mp3",
+      "bytes": 33994
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_hit/fs504615_369326.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barHit/fs586841_270589.mp3",
+      "bytes": 11016
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_sword/fs471097.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_roar/fs212764_p93.mp3",
+      "bytes": 36502
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barHit/fs586841_351312.mp3",
+      "bytes": 11329
+    },
+    {
+      "path": "assets/audio/sundiata/sfx_barHit/fs369326_270589.mp3",
+      "bytes": 11643
+    },
+    {
+      "path": "assets/audio/dode/intro/rec_1792604100408_e2.mp3",
+      "bytes": 39750
+    },
+    {
+      "path": "assets/audio/dode/reply/rec_1792604202110_e2.mp3",
+      "bytes": 27211
+    },
+    {
+      "path": "assets/audio/dode/select/rec_1792604435495_e2.mp3",
+      "bytes": 28883
+    },
+    {
+      "path": "assets/audio/dode/special_goldArmlet/rec_1792606105618_e2.mp3",
+      "bytes": 16344
+    },
+    {
+      "path": "assets/audio/dode/special_ampeLeft/rec_1792605011051_e2.mp3",
+      "bytes": 13836
+    },
+    {
+      "path": "assets/audio/dode/special_risingAmpe/rec_1792605011051_e2.mp3",
+      "bytes": 13836
+    },
+    {
+      "path": "assets/audio/dode/legend_art/rec_1792604607313_e1.mp3",
+      "bytes": 33062
+    },
+    {
+      "path": "assets/audio/dode/legend_art/rec_1792604636235_e2.mp3",
+      "bytes": 26793
+    },
+    {
+      "path": "assets/audio/dode/win_round/rec_1792605316128_e2.mp3",
+      "bytes": 26793
+    },
+    {
+      "path": "assets/audio/dode/win_match/rec_1792605237531_e2.mp3",
+      "bytes": 31391
+    },
+    {
+      "path": "assets/audio/dode/knockdown/rec_1792605142742_e2.mp3",
+      "bytes": 28047
+    },
+    {
+      "path": "assets/audio/dode/hurt_light/rec_1792605510951_e1.mp3",
+      "bytes": 4641
+    },
+    {
+      "path": "assets/audio/dode/hurt_heavy/rec_1792605606281_e1.mp3",
+      "bytes": 13000
+    },
+    {
+      "path": "assets/audio/dode/sfx_guardCut/fs263595_a.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/dode/sfx_guardCut/fs403235.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/dode/sfx_guardCut/fs507466.mp3",
+      "bytes": 5687
+    },
+    {
+      "path": "assets/audio/global/ui_move/marimba_G.mp3",
+      "bytes": 9239
+    },
+    {
+      "path": "assets/audio/global/ui_move/marimba_C.mp3",
+      "bytes": 9239
+    },
+    {
+      "path": "assets/audio/global/ui_move/marimba_Bb.mp3",
+      "bytes": 9239
+    },
+    {
+      "path": "assets/audio/global/ui_move/marimba_D.mp3",
+      "bytes": 9239
+    },
+    {
+      "path": "assets/audio/global/ui_move/marimba_F.mp3",
+      "bytes": 7567
+    },
+    {
+      "path": "assets/audio/global/ui_confirm/bell.mp3",
+      "bytes": 15508
+    },
+    {
+      "path": "assets/audio/global/ui_back/marimba_down.mp3",
+      "bytes": 26793
+    },
+    {
+      "path": "assets/audio/global/ui_locked/scrape.mp3",
+      "bytes": 8403
+    },
+    {
+      "path": "assets/audio/global/ui_pick/bells.mp3",
+      "bytes": 43511
+    },
+    {
+      "path": "assets/audio/global/ui_fight/war_drum.mp3",
+      "bytes": 56468
+    },
+    {
+      "path": "assets/audio/global/hit_medium/fs348242.mp3",
+      "bytes": 4433
+    },
+    {
+      "path": "assets/audio/global/hit_medium/fs348243.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/global/hit_medium/fs517744.mp3",
+      "bytes": 7568
+    },
+    {
+      "path": "assets/audio/global/hit_light/fs244513.mp3",
+      "bytes": 5374
+    },
+    {
+      "path": "assets/audio/global/hit_light/fs94778.mp3",
+      "bytes": 3806
+    },
+    {
+      "path": "assets/audio/global/hit_heavy/fs490769.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/global/block/fs131142.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/global/hit_heavy/fs399183.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/global/block/fs464498.mp3",
+      "bytes": 3493
+    },
+    {
+      "path": "assets/audio/global/block/fs464499.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/global/music_menu/menu_loop_ghana_instruments.mp3",
+      "bytes": 401285
+    },
+    {
+      "path": "assets/audio/global/clash/fs218460.mp3",
+      "bytes": 4120
+    },
+    {
+      "path": "assets/audio/global/land/fs187136.mp3",
+      "bytes": 8195
+    },
+    {
+      "path": "assets/audio/global/ko_impact/fs369711.mp3",
+      "bytes": 6314
+    },
+    {
+      "path": "assets/audio/global/land/fs346692.mp3",
+      "bytes": 4747
+    },
+    {
+      "path": "assets/audio/global/music_intro/intro-sound.mp3",
+      "bytes": 259891
+    },
+    {
+      "path": "assets/audio/global/music_versus/fs264284_loop.mp3",
+      "bytes": 176110
+    },
+    {
+      "path": "assets/audio/global/legend_clash_drums/fs209546_366090.mp3",
+      "bytes": 46125
+    },
+    {
+      "path": "assets/audio/global/legend_clash/fs364531_840628.mp3",
+      "bytes": 36720
+    },
+    {
+      "path": "assets/audio/global/legend_clash_step1/fs270589_s1.mp3",
+      "bytes": 9449
+    },
+    {
+      "path": "assets/audio/global/legend_clash_step2/fs270589_s2.mp3",
+      "bytes": 8195
+    },
+    {
+      "path": "assets/audio/global/legend_clash_step4/fs270589_s4.mp3",
+      "bytes": 6627
+    },
+    {
+      "path": "assets/audio/global/legend_clash_step3/fs270589_s3.mp3",
+      "bytes": 7254
+    },
+    {
+      "path": "assets/audio/global/legend_clash_miss/fs434979_364690.mp3",
+      "bytes": 8508
+    },
+    {
+      "path": "assets/audio/global/legend_clash_win/fs364531_518992.mp3",
+      "bytes": 32018
+    },
+    {
+      "path": "assets/audio/global/legend_clash_draw/fs364531_209546.mp3",
+      "bytes": 26376
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_gasp/fs264376_gasp_a.mp3",
+      "bytes": 40482
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_gasp/fs439258_gasp_b.mp3",
+      "bytes": 35780
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_gasp/fs439258_gasp_c.mp3",
+      "bytes": 46438
+    },
+    {
+      "path": "assets/audio/global/music_versus/fs608808.mp3",
+      "bytes": 401285
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_cheer/fs675102_cheer_a.mp3",
+      "bytes": 37974
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_cheer/fs675102_cheer_c.mp3",
+      "bytes": 45184
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_cheer/fs675102_cheer_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_cheer/fs675102_cheer_d.mp3",
+      "bytes": 47692
+    },
+    {
+      "path": "assets/audio/global/music_versus/fs608998.mp3",
+      "bytes": 401285
+    },
+    {
+      "path": "assets/audio/global/music_versus/fs464023.mp3",
+      "bytes": 401285
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_round/fs675102_round_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_ko/fs675102_ko_a.mp3",
+      "bytes": 107565
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/crowd_ko/fs455659_ko_b.mp3",
+      "bytes": 144867
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_gasp/fs264376_gasp_a.mp3",
+      "bytes": 40482
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_gasp/fs439258_gasp_c.mp3",
+      "bytes": 46438
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_cheer/fs675102_cheer_a.mp3",
+      "bytes": 37974
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_cheer/fs675102_cheer_c.mp3",
+      "bytes": 45184
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_gasp/fs439258_gasp_b.mp3",
+      "bytes": 35780
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_cheer/fs675102_cheer_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_round/fs675102_round_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_cheer/fs675102_cheer_d.mp3",
+      "bytes": 47692
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_ko/fs675102_ko_a.mp3",
+      "bytes": 107565
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/ambience/fs423711_loop.mp3",
+      "bytes": 360848
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_gasp/fs439258_gasp_b.mp3",
+      "bytes": 35780
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_gasp/fs264376_gasp_a.mp3",
+      "bytes": 40482
+    },
+    {
+      "path": "assets/audio/stage-kumase-1900/music/kumase-1900_music_loop.mp3",
+      "bytes": 521657
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_cheer/fs675102_cheer_a.mp3",
+      "bytes": 37974
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_gasp/fs439258_gasp_c.mp3",
+      "bytes": 46438
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_round/fs675102_round_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/crowd_ko/fs455659_ko_b.mp3",
+      "bytes": 144867
+    },
+    {
+      "path": "assets/audio/stage-kakum-night/music/kakum-night_music_loop.mp3",
+      "bytes": 444334
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_cheer/fs675102_cheer_d.mp3",
+      "bytes": 47692
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_ko/fs675102_ko_a.mp3",
+      "bytes": 107565
+    },
+    {
+      "path": "assets/audio/stage-kakum-night/ambience/fs462889_loop.mp3",
+      "bytes": 456769
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/crowd_ko/fs455659_ko_b.mp3",
+      "bytes": 144867
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/ambience/fs835518_loop.mp3",
+      "bytes": 408809
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_gasp/fs439258_gasp_b.mp3",
+      "bytes": 35780
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_gasp/fs439258_gasp_c.mp3",
+      "bytes": 46438
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_gasp/fs264376_gasp_a.mp3",
+      "bytes": 40482
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_cheer/fs675102_cheer_a.mp3",
+      "bytes": 37974
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_cheer/fs675102_cheer_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/ambience/fs423711_loop.mp3",
+      "bytes": 360848
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_cheer/fs675102_cheer_d.mp3",
+      "bytes": 47692
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_cheer/fs675102_cheer_c.mp3",
+      "bytes": 45184
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_round/fs675102_round_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-keta-anyako/music/keta-anyako_music_loop.mp3",
+      "bytes": 547152
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_gasp/fs264376_gasp_a.mp3",
+      "bytes": 40482
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_gasp/fs439258_gasp_c.mp3",
+      "bytes": 46438
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_gasp/fs439258_gasp_b.mp3",
+      "bytes": 35780
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/crowd_ko/fs455659_ko_b.mp3",
+      "bytes": 144867
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_cheer/fs675102_cheer_a.mp3",
+      "bytes": 37974
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_cheer/fs675102_cheer_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_cheer/fs675102_cheer_d.mp3",
+      "bytes": 47692
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_round/fs675102_round_b.mp3",
+      "bytes": 48946
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/ambience/fs423711_loop.mp3",
+      "bytes": 360848
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_cheer/fs675102_cheer_c.mp3",
+      "bytes": 45184
+    },
+    {
+      "path": "assets/audio/stage-kwaman-1701/music/kwaman-1701_music_loop.mp3",
+      "bytes": 549660
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_ko/fs675102_ko_a.mp3",
+      "bytes": 107565
+    },
+    {
+      "path": "assets/web-IDNh7frg.js",
+      "bytes": 2599
+    },
+    {
+      "path": "assets/web-CaqoH7Gs.js",
+      "bytes": 5124
+    },
+    {
+      "path": "assets/audio/stage-notse/crowd_ko/fs455659_ko_b.mp3",
+      "bytes": 144867
+    },
+    {
+      "path": "assets/audio/stage-feyiase-1701/music/feyiase-1701_music_loop.mp3",
+      "bytes": 641193
+    },
+    {
+      "path": "assets/audio/stage-notse/ambience/fs450573_loop.mp3",
+      "bytes": 276838
+    },
+    {
+      "path": "assets/audio/stage-notse/music/notse_music_loop.mp3",
+      "bytes": 427616
+    }
+  ],
+  "missingFiles": [
+    {
+      "path": "favicon.ico",
+      "status": 404
+    },
+    {
+      "path": "assets/",
+      "error": "Error: EISDIR: illegal operation on a directory, open 'C:\\Users\\Admin\\Desktop\\akofena-re\\mirror\\assets'"
+    },
+    {
+      "path": "assets/assets/menu/cards/cpu.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/assets/menu/cards/two.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/${t.card}",
+      "status": 404
+    },
+    {
+      "path": "assets/assets/portraits/${e}_key.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/${e.card}",
+      "status": 404
+    },
+    {
+      "path": "assets/${new URL(`assets/adinkra/${e}.svg`,document.baseURI",
+      "status": 404
+    },
+    {
+      "path": "assets/${e.portrait(t.chars[1]",
+      "status": 404
+    },
+    {
+      "path": "assets/${e.portrait(r",
+      "status": 404
+    },
+    {
+      "path": "assets/${e.portrait(t.chars[0]",
+      "status": 404
+    },
+    {
+      "path": "${e.video}",
+      "status": 404
+    },
+    {
+      "path": "assets/menu/cards/${e}.webp",
+      "status": 404
+    },
+    {
+      "path": "`,i+=c.createDataURL(e,t),i+=`",
+      "status": 404
+    },
+    {
+      "path": "assets/anim/overrides.js",
+      "status": 404
+    },
+    {
+      "path": "assets/audio/manifest.js",
+      "status": 404
+    },
+    {
+      "path": "assets/sw.js",
+      "status": 404
+    },
+    {
+      "path": "assets/${US[e.char]}",
+      "status": 404
+    },
+    {
+      "path": "assets/${US[r.char]}",
+      "status": 404
+    },
+    {
+      "path": "assets/shop/pack-${rD[e]}.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/${e.portrait}",
+      "status": 404
+    },
+    {
+      "path": "assets/${e.face}",
+      "status": 404
+    },
+    {
+      "path": "assets/${CA.face(e.rule.legend",
+      "status": 404
+    },
+    {
+      "path": "assets/${Kj(e.face",
+      "status": 404
+    },
+    {
+      "path": "assets/${Kj(e.opponent.face",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.d.face(e.avatarChar",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.d.face(t.avatarChar",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.view===`hub`&&this.t",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.d.portrait(r",
+      "status": 404
+    },
+    {
+      "path": "assets/assets/portraits/${n}_key.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.view===`setup`",
+      "status": 404
+    },
+    {
+      "path": "assets/${T(no(e.art,e.id",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.d.myFace(",
+      "status": 404
+    },
+    {
+      "path": "assets/${no(e.art,`setup`",
+      "status": 404
+    },
+    {
+      "path": "assets/${no(e.art,e.id",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.h.portrait(e",
+      "status": 404
+    },
+    {
+      "path": "assets/${eF(i.id",
+      "status": 404
+    },
+    {
+      "path": "assets/${this.d.face(a.avatarChar",
+      "status": 404
+    },
+    {
+      "path": "assets/${e[n%e.length]}",
+      "status": 400
+    },
+    {
+      "path": "assets/${VF(no(e.art,e.id",
+      "status": 404
+    },
+    {
+      "path": "assets/assets/menu/cards/tours.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/${VF(no(r.t.art,r.t.id",
+      "status": 404
+    },
+    {
+      "path": "assets/${t.art[e]}",
+      "status": 404
+    },
+    {
+      "path": "assets/${wn(n.char",
+      "status": 404
+    },
+    {
+      "path": "assets/${wn(r.char",
+      "status": 404
+    },
+    {
+      "path": "assets/${n(e.avatarChar",
+      "status": 404
+    },
+    {
+      "path": "assets/${Qb[e].preview",
+      "status": 404
+    },
+    {
+      "path": "assets/${t.portrait}",
+      "status": 404
+    },
+    {
+      "path": "assets/${Kt.yaa}",
+      "status": 404
+    },
+    {
+      "path": "assets/${wn(e.from",
+      "status": 404
+    },
+    {
+      "path": "assets/${Z.face}",
+      "status": 404
+    },
+    {
+      "path": "assets/assets/stages/${G}.webp",
+      "status": 404
+    },
+    {
+      "path": "assets/${wn(e.from.avatarChar",
+      "status": 404
+    },
+    {
+      "path": "assets/${wn(t[(r+e*7",
+      "error": "Error: ENOENT: no such file or directory, open 'C:\\Users\\Admin\\Desktop\\akofena-re\\mirror\\assets\\${wn(t[(r+e*7'"
+    },
+    {
+      "path": "assets/${Kt[e.fighters[0].char]}",
+      "status": 404
+    },
+    {
+      "path": "${T(e.prizeVideo)}",
+      "status": 404
+    },
+    {
+      "path": "${this.h.face(a.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${this.h.face(t.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${this.h.portrait(e)}",
+      "status": 404
+    },
+    {
+      "path": "${this.h.face(r",
+      "status": 404
+    },
+    {
+      "path": "${this.h.face(e.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.portrait(e.emblem.slice(7))}",
+      "status": 404
+    },
+    {
+      "path": "${Je(`/api/art/${e.emblem.slice(7)}.webp`)}",
+      "status": 404
+    },
+    {
+      "path": "${this.h.face(i",
+      "status": 404
+    },
+    {
+      "path": "${this.h.face(t.mvp.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.portrait(e)}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.face(e.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.myFace()}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.face(t.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${e.url}",
+      "status": 404
+    },
+    {
+      "path": "${oF(t.src)}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.portrait(n.id)}",
+      "status": 404
+    },
+    {
+      "path": "${this.d.portrait(e.id)}",
+      "status": 404
+    },
+    {
+      "path": "${oz(t.src)}",
+      "status": 404
+    },
+    {
+      "path": "${n(t.avatarChar)}",
+      "status": 404
+    },
+    {
+      "path": "${n.file}",
+      "status": 404
+    },
+    {
+      "path": "${e.art}",
+      "status": 404
+    },
+    {
+      "path": "cdn-cgi/l/email-protection",
+      "status": 404
+    },
+    {
+      "path": "mailto:",
+      "error": "Error: ENOENT: no such file or directory, open 'C:\\Users\\Admin\\Desktop\\akofena-re\\mirror\\mailto:'"
+    }
+  ]
+}
